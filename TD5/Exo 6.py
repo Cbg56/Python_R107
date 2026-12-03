@@ -6,7 +6,7 @@ def compte(chaine):
 
 def voy(chaine):
     compte = 0
-    voy = ["aeiouy"]
+    voy = ["a","e","i","o","u","y"]
     for i in chaine:
         for j in voy:
             if i == j:
@@ -14,9 +14,9 @@ def voy(chaine):
     return compte
 
 def test_wagon(chaine):
-    chaine_test = ["wagon"]
+    chaine_test = ["w","a","g","o","n"]
     test = False
-    indx_chaine_test,cmpt, index = 0, 0, -5
+    indx_chaine_test,cmpt, index = 0, 0, 0
     for i in chaine:
         if i == chaine_test[indx_chaine_test]:
             indx_chaine_test = indx_chaine_test + 1
@@ -24,7 +24,7 @@ def test_wagon(chaine):
             indx_chaine_test = 0
         if not test:
             index += 1
-        if indx_chaine_test == 4:
+        if indx_chaine_test == 3:
             if chaine[index+1] == chaine_test[indx_chaine_test]:
                 test = True
                 cmpt += 1
