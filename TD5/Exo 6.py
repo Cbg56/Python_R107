@@ -1,3 +1,6 @@
+from psutil import process_iter
+
+
 def compte(chaine):
     indx = 0
     for i in chaine:
@@ -14,10 +17,11 @@ def voy(chaine):
     return compte
 
 def test_wagon(chaine):
-    chaine_test = ["w","a","g","o","n"]
+    chaine_test = "wagon"
     test = False
     indx_chaine_test,cmpt, index = 0, 0, 0
     for i in chaine:
+        print(i,indx_chaine_test,cmpt,index )
         if i == chaine_test[indx_chaine_test]:
             indx_chaine_test = indx_chaine_test + 1
         else:
@@ -25,7 +29,7 @@ def test_wagon(chaine):
         if not test:
             index += 1
         if indx_chaine_test == 3:
-            if chaine[index+1] == chaine_test[indx_chaine_test]:
+            if chaine[index+1] == chaine_test[4]:
                 test = True
                 cmpt += 1
                 indx_chaine_test = 0
